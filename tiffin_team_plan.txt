@@ -1,0 +1,62 @@
+Tiffin-booking app
+
+Task-1
+
+Developer: Build a page where customers can book their daily tiffin.
+Developer: Integrate a payment option for monthly meal subscriptions.
+
+Tester: Verify that customers receive the correct meal after booking.
+Tester: Test whether the delivery slot selection works properly.
+
+Designer: Create an attractive weekly tiffin menu layout. Designer:
+Sketch a simple checkout screen for meal orders.
+
+Data Analyst: Compare customer preferences for vegetarian and
+non-vegetarian meals. Data Analyst: Calculate which tiffin dishes
+receive the most orders.
+
+AI Engineer: Recommend meals based on a customer’s previous orders. AI
+Engineer: Predict daily tiffin demand using past booking data.
+
+Task-2
+
+Emerging jobs
+
+1.  AI/ML Engineer – Develops intelligent applications using artificial
+    intelligence.
+2.  Data Engineer – Builds systems to collect and organise large amounts
+    of data.
+3.  Cybersecurity Specialist – Protects applications and information
+    from cyberattacks.
+4.  Cloud Engineer – Manages applications and services on cloud
+    platforms.
+5.  DevOps Engineer – Automates software development and deployment
+    processes.
+
+Cybersecurity Specialist: Protect customer account details and payment
+information in TiffinGo.
+
+Task-3
+
+  -----------------------------------------------------------------------
+  Factor            Zoho (product     TCS (service      Your tiffin app
+                    company)          company)          
+  ----------------- ----------------- ----------------- -----------------
+  Who pays them     Businesses and    Client companies  Tiffin customers
+                    individual                          
+                    customers                           
+
+  What they sell or Software products IT services and   Tiffin booking
+  deliver                             solutions         and delivery
+
+  A typical work    Improve a CRM     Develop software  Add a weekly meal
+  item              feature           for a client      menu
+  -----------------------------------------------------------------------
+
+Task-4
+
+Team tools
+
+GitHub: Commit the Sunday special menu code. Slack: Coordinate menu
+updates with the team. Jira: Track the Sunday special menu development
+task.
