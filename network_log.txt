@@ -1,0 +1,69 @@
+Task-1
+
+Domain: example.com
+172.66.147.243 - IPv4
+104.20.23.154 - IPv4
+
+Domain: www.wikipedia.org
+2001:df2:e500:ed1a::1 - IPv6
+103.102.166.224 - IPv4
+
+Domain: amazon.in
+3.253.170.100 - IPv4
+3.253.168.43 - IPv4
+3.253.176.101 - IPv4
+
+Domain: www.github.com
+4.186.157.192 - IPv4
+
+Domain: openstreetmap.org
+2a04:4e42:200::311 - IPv6
+2a04:4e42:400::311 - IPv6
+2a04:4e42::311 - IPv6
+2a04:4e42:600::311 - IPv6
+151.101.1.55 - IPv4
+151.101.129.55 - IPv4
+151.101.193.55 - IPv4
+151.101.65.55 - IPv4
+
+DNS HIERARCHY
+
+example.com:
+. → .com → example.com
+
+www.wikipedia.org:
+. → .org → wikipedia.org → www.wikipedia.org
+
+amazon.in:
+. → .in → amazon.in
+
+www.github.com:
+. → .com → github.com → www.github.com
+
+openstreetmap.org:
+. → .org → openstreetmap.org
+
+
+TASK 2 - BROWSER NETWORK REQUESTS
+
+Name	                         Method	      Status	Type
+example.com	                  GET	       304	document
+ietabapi_wp.js	                  GET	       200	script
+s.js	                          GET	       200	script
+this-page-does-not-exist-12345	  GET	       404	document
+
+404 REQUEST
+
+Name: this-page-does-not-exist-12345
+Method: GET
+Status: 404 Not Found
+Type: document
+
+Task 3 — Tiffin network map
+
+Tiffin network map — Activity	        Protocol	Status code
+Open menu page	                         HTTPS	             200
+Open a deleted meal page	         HTTPS	             404
+Place an order while server crashes	 HTTPS	             500
+Send confirmation email	                 SMTP	             none
+Upload meal photos	                 FTP	             none
