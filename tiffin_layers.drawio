@@ -1,0 +1,122 @@
+<mxfile host="app.diagrams.net" pages="3">
+  <diagram name="Layers" id="3pd6rTqtKxYHb4LS379l">
+    <mxGraphModel dx="1459" dy="1057" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vwzaW2yUU0d415EYvrup-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#EEF4FF,#0066CC);" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;UI (User Interface)&lt;br&gt;&lt;br&gt;1. Home / Menu Screen&lt;br&gt;2. Meal Details Screen&lt;br&gt;3. Order / Checkout Screen&lt;/b&gt;&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="150" width="305" x="273" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="vwzaW2yUU0d415EYvrup-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#EEF4FF,#006600);" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;Business Logic&lt;br&gt;&lt;br&gt;1. Menu Availability Rule&lt;br&gt;2. Quantity Validation Rule&lt;br&gt;3. Delivery Slot Validation Rule&lt;/b&gt;&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="150" width="305" x="273" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="vwzaW2yUU0d415EYvrup-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#EEF4FF,#994C00);" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;Database&lt;br&gt;&lt;br&gt;1. Users Table&lt;br&gt;2. Meals Table&lt;br&gt;3. Orders Table&lt;/b&gt;&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="150" width="305" x="273" y="500" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="AAPp7nuuCMvN-iFIVaRG" name="Platforms">
+    <mxGraphModel dx="1407" dy="1129" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="40zmtLzmzcDRkKUzLXpa-1" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#006EAF;strokeWidth=1;fontSize=13;fontColor=light-dark(#FFFFFF,#FFFFFF);fillColor=#1ba1e2;glass=0;shadow=0;multiple=0;" value="&lt;p&gt;&lt;strong&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Desktop App&lt;/font&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Screen: Admin Dashboard&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Runs on: Laptop&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="300" x="-167" y="-84" as="geometry" />
+        </mxCell>
+        <mxCell id="40zmtLzmzcDRkKUzLXpa-4" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#6F0000;strokeWidth=1;fontSize=13;fontColor=light-dark(#FFFFFF,#000000);fillColor=#a20025;glass=0;" value="&lt;p&gt;&lt;strong&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Web App&lt;/font&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Screen: Customer Menu Screen&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Runs in: Browser&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="300" x="-167" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="40zmtLzmzcDRkKUzLXpa-5" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#2D7600;strokeWidth=1;fontSize=13;fontColor=light-dark(#FFFFFF,#FFFFFF);fillColor=#60a917;" value="&lt;div&gt;&lt;p&gt;&lt;strong&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Mobile App&lt;/font&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Screen: Order Tracking Screen&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Runs on: Phone&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="300" x="-167" y="204" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="dmvJmZoFGO7Ps4jZAWuI" name="Order Flow">
+    <mxGraphModel dx="1239" dy="608" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-33" edge="1" parent="1" source="RsBpCR6NT0HpX0FuT8Rq-1" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;strokeColor=light-dark(#001DBC,#0066CC);strokeWidth=3.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;fillColor=#0050ef;entryX=-0.003;entryY=0.242;entryDx=0;entryDy=0;" target="RsBpCR6NT0HpX0FuT8Rq-2">
+          <mxGeometry relative="1" x="-0.0911" as="geometry">
+            <mxPoint x="205.43668026394312" y="318.30555555555554" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-52" connectable="0" parent="RsBpCR6NT0HpX0FuT8Rq-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=light-dark(#5A626E,#FFFFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;rounded=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;1. Meal ID + Quantity&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(Request)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0452" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#EEF4FF,#006666);roundedPerimeter=1;" value="&lt;p&gt;&lt;strong&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Browser&lt;/font&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;(Customer)&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="237" width="149" x="-198" y="261" as="geometry" />
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-34" edge="1" parent="1" source="RsBpCR6NT0HpX0FuT8Rq-2" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;strokeColor=light-dark(#000000,#00CC66);strokeWidth=3.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="RsBpCR6NT0HpX0FuT8Rq-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-52.81" y="438.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-50" connectable="0" parent="RsBpCR6NT0HpX0FuT8Rq-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=light-dark(#5A626E,#FFFFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;rounded=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;6. Order Confirmation + Status&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(Response)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0189" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-40" edge="1" parent="1" source="RsBpCR6NT0HpX0FuT8Rq-2" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;strokeColor=light-dark(#0066CC,#0066CC);strokeWidth=3.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;edgeStyle=orthogonalEdgeStyle;libavoidRouting=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.479;exitY=-0.001;exitDx=0;exitDy=0;" target="RsBpCR6NT0HpX0FuT8Rq-3">
+          <mxGeometry relative="1" x="-0.0197" as="geometry">
+            <Array as="points">
+              <mxPoint x="280.4" y="241" />
+              <mxPoint x="706.5" y="241" />
+            </Array>
+            <mxPoint x="281" y="261" as="sourcePoint" />
+            <mxPoint x="705.71" y="258.27" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-45" connectable="0" parent="RsBpCR6NT0HpX0FuT8Rq-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=light-dark(#5A626E,#FFFFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#FFFFFF);rounded=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;2. Check Meal + Availability&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(Response)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0197" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-43" edge="1" parent="1" source="RsBpCR6NT0HpX0FuT8Rq-2" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;strokeColor=light-dark(#000000,#0066CC);strokeWidth=3.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="RsBpCR6NT0HpX0FuT8Rq-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="629" y="439.17" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-47" connectable="0" parent="RsBpCR6NT0HpX0FuT8Rq-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=light-dark(#5A626E,#FFFFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;rounded=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;4. Save Order + Quantity&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(Request)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0146" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#3700CC;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=light-dark(#6A00FF,#99FFCC);roundedPerimeter=1;" value="&lt;div&gt;&lt;p&gt;&lt;strong&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Backend&lt;/font&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;(Server)&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="237" width="149" x="209" y="261" as="geometry" />
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-41" edge="1" parent="1" source="RsBpCR6NT0HpX0FuT8Rq-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#000000,#00CC66);strokeWidth=3.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="RsBpCR6NT0HpX0FuT8Rq-2">
+          <mxGeometry relative="1" x="-0.0004" as="geometry">
+            <Array as="points">
+              <mxPoint x="706.5" y="546.6" />
+              <mxPoint x="283.5" y="546.6" />
+            </Array>
+            <mxPoint x="283.5" y="502.33" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-48" connectable="0" parent="RsBpCR6NT0HpX0FuT8Rq-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=light-dark(#5A626E,#FFFFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;rounded=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;5. Order ID + Confirmation&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(Response)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0427" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-42" edge="1" parent="1" source="RsBpCR6NT0HpX0FuT8Rq-3" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;strokeColor=light-dark(#00CC66,#00CC66);strokeWidth=3.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;fillColor=#60a917;entryX=0.998;entryY=0.248;entryDx=0;entryDy=0;" target="RsBpCR6NT0HpX0FuT8Rq-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360.93" y="320.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-44" connectable="0" parent="RsBpCR6NT0HpX0FuT8Rq-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=light-dark(#5A626E,#FFFFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;rounded=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;3. Meal Details + Availability&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(Response)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0329" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RsBpCR6NT0HpX0FuT8Rq-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#001DBC;strokeWidth=1;arcSize=18;fontSize=13;fontColor=light-dark(#FFFFFF,#FFFFFF);fillColor=light-dark(#0050EF,#0066CC);roundedPerimeter=1;" value="&lt;p&gt;&lt;strong&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Database&lt;/font&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;(Storage)&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="237" width="149" x="632" y="261" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
